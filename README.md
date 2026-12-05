@@ -1,5 +1,2 @@
 # Pawwritten
-
-ちょっとした短いコードとか、懐かしいコードの復習とか。  
-本を読んだり、調べものをしたりして書いたコードを置いておく。  
-
+my handwritten code and notes. 
